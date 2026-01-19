@@ -1,0 +1,101 @@
+pwd # afficher le répertoire courant
+cd nom_du_répertoire # changer de répertoire
+
+ls # lister les fichiers et dossiers du répertoire courant
+mkdir nom_du_dossier # créer un nouveau dossier
+rm nom_du_fichier # supprimer un fichier
+rm -r nom_du_dossier # supprimer un dossier et son contenu
+
+
+
+
+
+
+Configurer Git
+git config --global user.name "votre_nom"
+git config --global user.email"votre_nom"
+
+Lister la configuration Git
+git config --global --list
+
+How to configure Git
+
+
+
+Initialiser un dépôt/repository git via la commande git init.
+
+Initialize a Git repository
+git init
+
+
+
+
+Mettre en place un project à gérer avec Git
+
+Montrer le statut de l’arbre de travail
+git status
+
+
+
+
+
+
+
+5- GIT et GITHUB DARIJA: Indexer ses modifications
+git add nom_fichier
+
+Add file contents to the index
+git add .  # pour ajouter tous les fichiers modifiés dans le répertoire courant et ses sous-répertoires
+git reset nom_fichier  # pour retirer un fichier de l’index
+
+
+
+
+
+
+
+6- GIT et GITHUB DARIJA: Premier Commit
+git commit -m"Votre message ici"
+
+Your first Commit
+
+
+
+7- GIT et GITHUB DARIJA: Visualiser les modifications en cours
+git diff
+
+Show changes between commits, commit and working tree, etc
+
+
+git diff --cached  # pour voir les modifications indexées (staged) par rapport au dernier commit
+
+git log Afficher l’historique des commits
+
+
+
+
+
+ Afficher les détails d’un commit spécifique
+git show sha1
+
+git checkout sha1   # pour revenir à un commit spécifique
+
+git checkout master  # pour revenir à la branche master
+
+
+git branch          # pour lister les branches
+
+
+git checkout main    # pour se positionner sur la branche main
+
+
+
+git tag v1.0   # pour créer une étiquette/tag nommée v1.0 sur le commit courant
+
+
+git clone url_du_dépôt  # pour cloner un dépôt distant
+git remote add origin url_du_dépôt  # pour lier le dépôt local à un dépôt distant nommé origin
+git remote -v  # pour vérifier les dépôts distants configurés
+
+git config credential.helper store  # pour stocker les identifiants en clair (non recommandé pour la sécurité)
+git push -u origin main  # pour pousser la branche main vers le dépôt distant origin
